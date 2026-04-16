@@ -1,0 +1,401 @@
+denominacion_generica,atc_code,atc_level1,inn_name,n_registros
+KETOROLACO,M01AB15,M,ketorolac,167
+DICLOFENACO,D11AX18,D,diclofenac,161
+PARACETAMOL,N02BE01,N,paracetamol,159
+LORATADINA,R06AX13,R,loratadine,154
+CLINDAMICINA,D10AF01,D,clindamycin,146
+CIPROFLOXACINO,J01MA02,J,ciprofloxacin,139
+IBUPROFENO,C01EB16,C,ibuprofen,115
+AMOXICILINA,J01CA04,J,amoxicillin,114
+OMEPRAZOL,A02BC01,A,omeprazole,114
+ACICLOVIR,D06BB03,D,aciclovir,111
+RANITIDINA,A02BA02,A,ranitidine,107
+AMPICILINA,J01CA01,J,ampicillin,101
+CEFTRIAXONA,J01DD04,J,ceftriaxone,96
+AZITROMICINA,J01FA10,J,azithromycin,96
+AMBROXOL,R02AD05,R,ambroxol,94
+AMLODIPINO,C08CA01,C,amlodipine,88
+NIMESULIDA,M01AX17,M,nimesulide,87
+TERBINAFINA,D01AE15,D,terbinafine,82
+MELOXICAM,M01AC06,M,meloxicam,80
+NAPROXENO,G02CC02,G,naproxen,79
+KETOCONAZOL,D01AC08,D,ketoconazole,78
+METFORMINA,A10BA02,A,metformin,77
+SALBUTAMOL,R03AC02,R,salbutamol,72
+FLUCONAZOL,D01AC15,D,fluconazole,70
+CLARITROMICINA,J01FA09,J,clarithromycin,69
+MONTELUKAST,R03DC03,R,montelukast,69
+DICLOXACILINA,J01CF01,J,dicloxacillin,68
+METRONIDAZOL,A01AB17,A,metronidazole,67
+LEVOFLOXACINO,J01MA12,J,levofloxacin,66
+CEFOTAXIMA,J01DD01,J,cefotaxime,64
+CLOTRIMAZOL,A01AB18,A,clotrimazole,64
+SILDENAFIL,G04BE03,G,sildenafil,62
+PANTOPRAZOL,A02BC02,A,pantoprazole,59
+ALBENDAZOL,P02CA03,P,albendazole,58
+LEVETIRACETAM,N03AX14,N,levetiracetam,58
+CARBAMAZEPINA,N03AF01,N,carbamazepine,58
+NITAZOXANIDA,P01AX11,P,nitazoxanide,58
+METOCLOPRAMIDA,A03FA01,A,metoclopramide,57
+GABAPENTINA,N02BF01,N,gabapentin,56
+METAMIZOL SÓDICO,N02BB02,N,metamizole,56
+FLUOXETINA,N06AB03,N,fluoxetine,55
+CEFALEXINA,J01DB01,J,cefalexin,55
+SERTRALINA,N06AB06,N,sertraline,55
+FINASTERIDA,D11AX10,D,finasteride,55
+CAPTOPRIL,C09AA01,C,captopril,54
+TRAMADOL,N02AX02,N,tramadol,54
+CLORANFENICOL,D06AX02,D,chloramphenicol,53
+PIROXICAM,M01AC01,M,piroxicam,52
+GENTAMICINA,D06AX07,D,gentamicin,52
+KETOPROFENO,M01AE03,M,ketoprofen,52
+HIOSCINA,,,hyoscine,51
+CEFUROXIMA,J01DC02,J,cefuroxime,50
+HIDROCORTISONA,A01AC03,A,hydrocortisone,47
+CICLOSPORINA,L04AD01,L,ciclosporin,47
+DEXAMETASONA,A01AC02,A,dexamethasone,47
+MICONAZOL,A01AB09,A,miconazole,46
+ALPRAZOLAM,N05BA12,N,alprazolam,46
+VALPROATO DE MAGNESIO,N03AG01,N,valproic acid,46
+LOSARTÁN,C09CA01,C,losartan,46
+RISPERIDONA,N05AX08,N,risperidone,45
+BETAMETASONA,A07EA04,A,betamethasone,45
+PRAVASTATINA,C10AA03,C,pravastatin,44
+CETIRIZINA,,,cetirizina,44
+ÁCIDO ASCÓRBICO,G01AD03,G,ascorbic acid,44
+NIFEDIPINO,C08CA05,C,nifedipine,43
+METILPREDNISOLONA,,,metilprednisolona,43
+ORLISTAT,A08AB01,A,orlistat,43
+ERITROMICINA,D10AF02,D,erythromycin,41
+CEFACLOR,J01DC04,J,cefaclor,41
+TACROLIMUS,D11AH01,D,tacrolimus,41
+CLOPIDOGREL,B01AC04,B,clopidogrel,41
+DESLORATADINA,,,desloratadina,40
+PAROXETINA,N06AB05,N,paroxetine,40
+TAMSULOSINA,G04CA02,G,tamsulosin,39
+LEVONORGESTREL,G03AC03,G,levonorgestrel,38
+ATORVASTATINA,C10AA05,C,atorvastatin,38
+GEMCITABINA,,,gemcitabina,38
+MESALAZINA,A07EC02,A,mesalazine,37
+NAFAZOLINA,,,nafazolina,37
+CLONAZEPAM,N03AE01,N,clonazepam,37
+MEROPENEM,J01DH02,J,meropenem,37
+LOPERAMIDA,A07DA03,A,loperamide,36
+SIMVASTATINA,C10AA01,C,simvastatin,36
+MOMETASONA,D07AC13,D,mometasone,36
+ONDANSETRÓN,A04AA01,A,ondansetron,36
+CINARIZINA,,,cinarizina,35
+LANSOPRAZOL,A02BC03,A,lansoprazole,35
+PENTOXIFILINA,,,pentoxifilina,35
+PREDNISOLONA,A01AC04,A,prednisolone,35
+TOBRAMICINA,J01GB01,J,tobramycin,35
+LIDOCAÍNA,C01BB01,C,lidocaine,35
+ENALAPRIL,C09AA02,C,enalapril,34
+ONDANSETRON,A04AA01,A,ondansetron,34
+PACLITAXEL,L01CD01,L,paclitaxel,34
+CLORURO DE SODIO,,,cloruro de sodio,34
+ÁCIDO ACETILSALICÍLICO,A01AD05,A,acetylsalicylic acid,34
+ITRACONAZOL,J02AC02,J,itraconazole,33
+METOTREXATO,L01BA01,L,methotrexate,33
+CITALOPRAM,N06AB04,N,citalopram,33
+BUDESONIDA,A07EA06,A,budesonide,33
+TADALAFIL,G04BE08,G,tadalafil,33
+BENCIDAMINA,,,bencidamina,33
+BICALUTAMIDA,L02BB03,L,bicalutamide,33
+VITAMINAS Y MINERALES,,,vitaminas y minerales,33
+AMIKACINA,D06AX12,D,amikacin,32
+RIBAVIRINA,,,ribavirina,32
+LAMOTRIGINA,N03AX09,N,lamotrigine,32
+FUROSEMIDA,C03CA01,C,furosemide,31
+CEFTAZIDIMA,,,ceftazidima,31
+SOMATROPINA,,,somatropina,30
+CISAPRIDA,,,cisaprida,30
+CLONIXINATO DE LISINA,,,clonixinato de lisina,30
+BENZONATATO,,,benzonatato,30
+PROPOFOL,N01AX10,N,propofol,30
+DIFENHIDRAMINA,,,difenhidramina,30
+PREGABALINA,N02BF02,N,pregabalin,30
+AMIODARONA,C01BD01,C,amiodarone,29
+OLANZAPINA,N05AH03,N,olanzapine,29
+BEZAFIBRATO,C10AB02,C,bezafibrate,29
+DEXTROMETORFANO,R05DA09,R,dextromethorphan,28
+BECLOMETASONA,A07EA07,A,beclometasone,28
+OXALIPLATINO,,,oxaliplatino,28
+DIFENIDOL,,,difenidol,28
+TRIMEBUTINA,,,trimebutina,28
+PIOGLITAZONA,A10BG03,A,pioglitazone,28
+TOPIRAMATO,N03AX11,N,topiramate,28
+QUINFAMIDA,,,quinfamida,27
+MEBENDAZOL,P02CA01,P,mebendazole,27
+METOPROLOL,C07AB02,C,metoprolol,27
+LEVOCETIRIZINA,,,levocetirizina,27
+OXIMETAZOLINA,,,oximetazolina,27
+SUCRALFATO,A02BX02,A,sucralfate,27
+ANASTROZOL,L02BG03,L,anastrozole,27
+SIBUTRAMINA,,,sibutramina,26
+ELECTROLITOS ORALES,,,electrolitos orales,26
+BROMURO DE PINAVERIO,,,bromuro de pinaverio,26
+GLIBENCLAMIDA,A10BB01,A,glibenclamide,25
+LINCOMICINA,,,lincomicina,25
+SUBSALICILATO DE BISMUTO,,,subsalicilato de bismuto,25
+DOCETAXEL,L01CD02,L,docetaxel,25
+NISTATINA,A07AA02,A,nystatin,25
+VENLAFAXINA,N06AX16,N,venlafaxine,25
+LATANOPROST,S01EE01,S,latanoprost,25
+FELODIPINO,,,felodipino,25
+GLIMEPIRIDA,,,glimepirida,24
+OFLOXACINO,,,ofloxacino,24
+OCTREOTIDA,,,octreotida,24
+CARBOPLATINO,,,carboplatino,24
+BUPRENORFINA,N02AE01,N,buprenorphine,24
+CLOBETASOL,D07AD01,D,clobetasol,24
+INDOMETACINA,C01EB03,C,indometacin,23
+BROMHEXINA,,,bromhexina,23
+CALCITRIOL,A11CC04,A,calcitriol,23
+CANCELADO,,,cancelado,23
+VANCOMICINA,A07AA09,A,vancomycin,23
+MIDAZOLAM,N05CD08,N,midazolam,23
+FLUTICASONA,D07AC17,D,fluticasone,23
+EPIRUBICINA,,,epirubicina,23
+TELMISARTÁN,C09CA07,C,telmisartan,23
+QUETIAPINA,N05AH04,N,quetiapine,23
+ETORICOXIB,M01AH05,M,etoricoxib,22
+ATENOLOL,C07AB03,C,atenolol,22
+HALOPERIDOL,N05AD01,N,haloperidol,22
+HIPROMELOSA,,,hipromelosa,22
+HIDRALAZINA,,,hidralazina,22
+FEXOFENADINA,,,fexofenadina,22
+DULOXETINA,N06AX21,N,duloxetine,22
+PRAMIPEXOL,N04BC05,N,pramipexole,22
+DOXICICLINA,,,doxiciclina,21
+LIDOCAINA,C01BB01,C,lidocaine,21
+OXCARBAZEPINA,N03AF02,N,oxcarbazepine,21
+METILFENIDATO,N06BA04,N,methylphenidate,21
+NIMODIPINO,,,nimodipino,21
+IFOSFAMIDA,L01AA06,L,ifosfamide,21
+DESMOPRESINA,H01BA02,H,desmopressin,21
+IRINOTECAN,L01CE02,L,irinotecan,21
+CLOBENZOREX,A08AA08,A,clobenzorex,21
+NOREPINEFRINA,,,norepinefrina,21
+BROMURO DE IPRATROPIO,,,bromuro de ipratropio,21
+INMUNOGLOBULINA HUMANA NORMAL ENDOVENOSA,,,inmunoglobulina humana normal endovenosa,21
+VALSARTÁN,C09CA03,C,valsartan,21
+ESCITALOPRAM,N06AB10,N,escitalopram,21
+LISINOPRIL,C09AA03,C,lisinopril,20
+DICLOFENACO SODICO,,,diclofenaco sodico,20
+CEFADROXILO,,,cefadroxilo,20
+TETRACICLINA,,,tetraciclina,20
+LOSARTAN,C09CA01,C,losartan,20
+FLUOROURACILO,L01BC02,L,fluorouracil,20
+ÁCIDO ZOLEDRÓNICO,,,acido zoledronico,20
+KETOROLACO TROMETAMINA,,,ketorolaco trometamina,19
+MIRTAZAPINA,,,mirtazapina,19
+GANCICLOVIR,J05AB06,J,ganciclovir,19
+CEFALOTINA,,,cefalotina,19
+ZIDOVUDINA,J05AF01,J,zidovudine,19
+SULINDACO,,,sulindaco,19
+VINORELBINA,,,vinorelbina,19
+SULFADIAZINA DE PLATA,,,sulfadiazina de plata,19
+LEVOCARNITINA,,,levocarnitina,19
+NITRATO DE MICONAZOL,,,nitrato de miconazol,19
+VERAPAMILO,C08DA01,C,verapamil,19
+CEFIXIMA,,,cefixima,19
+CEFEPIMA,,,cefepima,19
+DIAZEPAM,N05BA01,N,diazepam,19
+MORFINA,N02AA01,N,morphine,19
+DOBUTAMINA,,,dobutamina,18
+SIROLIMUS,L01EG04,L,sirolimus,18
+LINEZOLID,J01XX08,J,linezolid,18
+INSULINA GLARGINA,A10AE04,A,insulin glargine,18
+FOSFOMICINA,,,fosfomicina,18
+CELECOXIB,L01XX33,L,celecoxib,18
+INMUNOGLOBULINA HUMANA NORMAL,,,inmunoglobulina humana normal,18
+KETOTIFENO,,,ketotifeno,18
+DEFLAZACORT,H02AB13,H,deflazacort,18
+MEMANTINA,N06DX01,N,memantine,18
+METADONA,,,metadona,18
+PROGESTERONA,G03DA04,G,progesterone,18
+CABERGOLINA,,,cabergolina,18
+ESOMEPRAZOL,A02BC05,A,esomeprazole,18
+ESTRÓGENOS CONJUGADOS,,,estrogenos conjugados,18
+AGUA ESTÉRIL PARA USO INYECTABLE,,,agua esteril para uso inyectable,18
+CLORFENAMINA,R06AB04,R,chlorphenamine,18
+FENITOÍNA SÓDICA,,,fenitoina sodica,18
+DIMENHIDRINATO,,,dimenhidrinato,17
+GLUCOSA,M01AX05,M,glucosa,17
+INSULINA HUMANA,,,insulin human,17
+MOXIFLOXACINO,,,moxifloxacino,17
+ACARBOSA,A10BF01,A,acarbose,17
+ISOCONAZOL,D01AC05,D,isoconazol,17
+ALOPURINOL,M04AA01,M,allopurinol,17
+MESNA,R05CB05,R,mesna,17
+TRETINOINA,,,tretinoina,17
+PERMETRINA,,,permetrina,17
+DORZOLAMIDA,S01EC03,S,dorzolamide,17
+SENÓSIDOS A-B,,,senosidos a-b,17
+CIMETIDINA,,,cimetidina,17
+TIMOLOL,C07AA06,C,timolol,16
+VORICONAZOL,J02AC03,J,voriconazole,16
+DINITRATO DE ISOSORBIDA,,,dinitrato de isosorbida,16
+CROMOGLICATO DE SODIO,,,cromoglicato de sodio,16
+DILTIAZEM,C05AE03,C,diltiazem,16
+CITICOLINA,,,citicolina,16
+TIBOLONA,,,tibolona,16
+PLANTAGO PSYLLIUM,,,plantago psyllium,16
+CITARABINA,,,citarabina,16
+ÁCIDO ALENDRÓNICO,,,acido alendronico,16
+NITROFURANTOÍNA,,,nitrofurantoina,16
+HIERRO,,,hierro,16
+CLORTALIDONA,,,clortalidona,15
+FILGRASTIM,L03AA02,L,filgrastim,15
+CINITAPRIDA,,,cinitaprida,15
+ISOTRETINOINA,,,isotretinoina,15
+ACIDO ALENDRONICO,,,acido alendronico,15
+ROSUVASTATINA,C10AA07,C,rosuvastatin,15
+BEVACIZUMAB,L01FG01,L,bevacizumab,15
+LEVODROPROPIZINA,,,levodropropizina,15
+IMIPRAMINA,N06AA02,N,imipramine,15
+DESVENLAFAXINA,,,desvenlafaxina,15
+TRETINOÍNA,,,tretinoina,15
+ESTRADIOL,G03CA03,G,estradiol,14
+CISPLATINO,L01XA01,L,cisplatin,14
+BENCILPENICILINA,,,bencilpenicilina,14
+MUPIROCINA,,,mupirocina,14
+OXIDO DE ZINC,,,oxido de zinc,14
+FAMOTIDINA,,,famotidina,14
+SIMETICONA,,,simeticona,14
+LAMIVUDINA,J05AF05,J,lamivudine,14
+CICLOPIROX,D01AE14,D,ciclopirox,14
+NORFLOXACINO,,,norfloxacino,14
+PREDNISONA,A07EA03,A,prednisone,14
+LACTULOSA,A06AD11,A,lactulose,14
+MICOFENOLATO DE MOFETILO,,,micofenolato de mofetilo,14
+TOLNAFTATO,,,tolnaftato,14
+SULFATO FERROSO,,,sulfato ferroso,14
+SEVOFLURANO,N01AB08,N,sevoflurane,14
+FENTANILO,N01AH01,N,fentanyl,14
+CEFDINIR,J01DD15,J,cefdinir,14
+MISOPROSTOL,A02BB01,A,misoprostol,14
+LETROZOL,L02BG04,L,letrozole,14
+RIVAROXABÁN,B01AF01,B,rivaroxaban,14
+TEMOZOLOMIDA,,,temozolomida,14
+GRANISETRÓN,A04AA02,A,granisetron,14
+VALPROATO SEMISÓDICO,,,valproato semisodico,14
+TENOFOVIR,J05AF07,J,tenofovir disoproxil,14
+ACETÓNIDO DE FLUOCINOLONA,,,acetonido de fluocinolona,14
+ZOLPIDEM,N05CF02,N,zolpidem,13
+MINOXIDIL,C02DC01,C,minoxidil,13
+RIFAMPICINA,J04AB02,J,rifampicin,13
+DOPAMINA,,,dopamina,13
+LORAZEPAM,N05BA06,N,lorazepam,13
+FENAZOPIRIDINA,,,fenazopiridina,13
+SUMATRIPTAN,N02CC01,N,sumatriptan,13
+FLUTAMIDA,,,flutamida,13
+LEUPRORELINA,,,leuprorelina,13
+CICLOFOSFAMIDA,L01AA01,L,cyclophosphamide,13
+INMUNOGLOBULINA HUMANA ANTI-D,,,inmunoglobulina humana anti-d,13
+SECNIDAZOL,P01AB07,P,secnidazol,13
+ÁCIDO MICOFENÓLICO,,,acido micofenolico,13
+DESONIDA,,,desonida,13
+OXITETRACICLINA,A01AB25,A,oxytetracycline,13
+ÁCIDO URSODEOXICÓLICO,,,acido ursodeoxicolico,13
+EPINASTINA,,,epinastina,13
+DOXORUBICINA,,,doxorubicina,13
+ERITROPOYETINA HUMANA RECOMBINANTE,,,eritropoyetina humana recombinante,13
+ESTROGENOS CONJUGADOS,,,estrogenos conjugados,12
+NALBUFINA,,,nalbufina,12
+BETAHISTINA,,,betahistina,12
+ACECLOFENACO,M01AB16,M,aceclofenac,12
+BRIMONIDINA,D11AX21,D,brimonidine,12
+DIGOXINA,C01AA05,C,digoxin,12
+BORTEZOMIB,L01XG01,L,bortezomib,12
+TESTOSTERONA,G03BA03,G,testosterone,12
+CLORURO DE POTASIO,,,cloruro de potasio,12
+ÓXIDO DE ZINC,,,oxido de zinc,12
+RITUXIMAB,L01FA01,L,rituximab,12
+PERÓXIDO DE BENZOILO,,,peroxido de benzoilo,12
+EXEMESTANO,,,exemestano,12
+PICOSULFATO SÓDICO,,,picosulfato sodico,12
+ATAZANAVIR,J05AE08,J,atazanavir,12
+NICOTINA,A11HA01,A,nicotina,12
+NIFUROXAZIDA,,,nifuroxazida,12
+MULTIVITAMÍNICO,,,multivitaminico,12
+IMATINIB,L01EA01,L,imatinib,11
+PROPRANOLOL,C07AA05,C,propranolol,11
+AMANTADINA,,,amantadina,11
+METAMIZOL SODICO,,,metamizol sodico,11
+DICLOFENACO DIETILAMONIO,,,diclofenaco dietilamonio,11
+SULFADIAZINA,,,sulfadiazina,11
+RALOXIFENO,,,raloxifeno,11
+ALENDRONATO,,,alendronato,11
+ATOMOXETINA,N06BA09,N,atomoxetine,11
+TAMOXIFENO,L02BA01,L,tamoxifen,11
+NITROFURAL,B05CA03,B,nitrofural,11
+MAZINDOL,A08AA05,A,mazindol,11
+OXITOCINA,H01BB02,H,oxytocin,11
+LEVOMEPROMAZINA,,,levomepromazina,11
+TEICOPLANINA,,,teicoplanina,11
+ADAPALENO,,,adapaleno,11
+PARICALCITOL,H05BX02,H,paricalcitol,11
+OSELTAMIVIR,J05AH02,J,oseltamivir,11
+SUGAMMADEX,V03AB35,V,sugammadex,11
+PIRACETAM,N06BX03,N,piracetam,11
+AZATIOPRINA,L04AX01,L,azathioprine,11
+ABACAVIR,J05AF06,J,abacavir,11
+VI,,,vi,11
+CARBONATO DE CALCIO,,,carbonato de calcio,11
+VACUNA ANTIINFLUENZA TRIVALENTE TIPOS A Y B,,,vacuna antiinfluenza trivalente tipos a y b,11
+CASSIA ANGUSTIFOLIA,,,cassia angustifolia,11
+AESCULUS HIPPOCASTANUM,,,aesculus hippocastanum,11
+RAMIPRIL,C09AA05,C,ramipril,10
+GALANTAMINA,,,galantamina,10
+FENITOINA,,,fenitoina,10
+ZIPRASIDONA,,,ziprasidona,10
+FENTERMINA,,,fentermina,10
+ESTAVUDINA,,,estavudina,10
+FLUNARIZINA,,,flunarizina,10
+FITOMENADIONA,B02BA01,B,phytomenadione,10
+AGUA INYECTABLE,,,agua inyectable,10
+ACETONIDO DE FLUOCINOLONA,,,acetonido de fluocinolona,10
+ACENOCUMAROL,,,acenocumarol,10
+VINCRISTINA,L01CA02,L,vincristine,10
+TOLTERODINA,,,tolterodina,10
+MELATONINA,,,melatonina,10
+REPAGLINIDA,,,repaglinida,10
+OXICODONA,N02AA05,N,oxycodone,10
+ERLOTINIB,L01EB02,L,erlotinib,10
+DIMETICONA,,,dimeticona,10
+BROMURO DE ROCURONIO,,,bromuro de rocuronio,10
+IRBESARTÁN,C09CA04,C,irbesartan,10
+DEXMEDETOMIDINA,,,dexmedetomidina,10
+LEVOTIROXINA SÓDICA,,,levotiroxina sodica,10
+CASPOFUNGINA,,,caspofungina,10
+DEXKETOPROFENO,,,dexketoprofeno,10
+RIFAXIMINA,,,rifaximina,10
+ÁCIDO RISEDRÓNICO,,,acido risedronico,10
+FUMARATO FERROSO,,,fumarato ferroso,10
+FACTOR VIII DE LA COAGULACIÓN SANGUÍNEA HUMANA,,,factor viii de la coagulacion sanguinea humana,10
+ISAVUCONAZOL,J02AC05,J,isavuconazol,10
+TRAVOPROST,S01EE04,S,travoprost,9
+ANTITROMBINA III,,,antitrombina iii,9
+TIAMAZOL,,,tiamazol,9
+BAÑO COLOIDE,,,baño coloide,9
+ASTEMIZOL,R06AX11,R,astemizol,9
+AMOROLFINA,,,amorolfina,9
+OXIBUTININA,,,oxibutinina,9
+EZETIMIBA,C10AX09,C,ezetimibe,9
+CLIOQUINOL,D08AH30,D,clioquinol,9
+CALCITONINA,,,calcitonina,9
+FENILEFRINA,,,fenilefrina,9
+HIDROQUINONA,,,hidroquinona,9
+EBASTINA,,,ebastina,9
+DUTASTERIDA,G04CB02,G,dutasteride,9
+MITOXANTRONA,,,mitoxantrona,9
+ATROPINA,A03BA01,A,atropine,9
+MINOCICLINA,,,minociclina,9
+HIALURONATO DE SODIO,,,hialuronato de sodio,9
+SITAGLIPTINA,,,sitagliptina,9
+ALPROSTADIL,C01EA01,C,alprostadil,9
+RIVASTIGMINA,N06DA03,N,rivastigmine,9
+VALACICLOVIR,J05AB11,J,valaciclovir,9
+ACETATO DE METILPREDNISOLONA,,,acetato de metilprednisolona,9

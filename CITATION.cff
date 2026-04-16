@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis, please cite it as below."
+title: "Alopaticos_2000_2025MX: Análisis del mercado de medicamentos genéricos alopáticos en México (2000–2025)"
+type: dataset
+authors:
+  - family-names: "Romero"
+    given-names: "Elba"
+    affiliation: "Universidad de Guadalajara"
+    email: "elba.romero@academicos.udg.mx"
+date-released: "2026-04-16"
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/elbaromero/Alopaticos_2000_2025MX"
+url: "https://github.com/elbaromero/Alopaticos_2000_2025MX"
+keywords:
+  - generic-medicines
+  - Mexico
+  - pharmaceutical-regulation
+  - COFEPRIS
+  - interchangeability
+  - ATC-classification
+  - open-data
+  - health-policy
+abstract: >-
+  Base de datos consolidada de 22,869 registros sanitarios de medicamentos
+  alopáticos otorgados por COFEPRIS en México entre 2000 y 2025, enriquecida
+  con clasificación ATC de la OMS, origen empresarial (nacional/internacional),
+  clasificación conforme al Artículo 226 de la Ley General de Salud, y análisis
+  de brechas frente al listado de Medicamentos Genéricos Intercambiables (MGI).
+  Incluye scripts R reproducibles y una aplicación Shiny interactiva.
+references:
+  - type: article
+    authors:
+      - family-names: "Zhong"
+        given-names: "H."
+      - family-names: "Tran"
+        given-names: "P."
+      - family-names: "Gao"
+        given-names: "Z."
+    title: "Applicability of the FDA pilot program on summary basis of approval information for ANDAs"
+    journal: "Pharmaceutics"
+    volume: 10
+    issue: 4
+    start: 263
+    year: 2018
+    doi: "10.3390/pharmaceutics10040263"

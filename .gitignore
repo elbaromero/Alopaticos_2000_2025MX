@@ -1,0 +1,22 @@
+# R
+.Rhistory
+.Rdata
+.Rproj.user
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Shiny logs
+*.log
+rsconnect/
+
+# Temp files
+*~
+*.swp
+*.bak
+
+# Large raw files (keep in releases or use Git LFS)
+data/raw/*.zip
+data/raw/pdfs/
